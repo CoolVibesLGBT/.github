@@ -244,7 +244,7 @@ Locale codes follow the application registry, including `hk`, `tw`, `kp` and `kr
 
 **Is it only for dating?** Friendship, social publishing, group conversations, places and community participation are also part of the product.
 
-**Where can I use it now?** Start at [coolvibes.lgbt](https://coolvibes.gay) in a browser or install the web app on a supported computer, phone or tablet. Native iOS/Android and the separate Chrome extension are not yet published.
+**Where can I use it now?** Start at [coolvibes.gay](https://coolvibes.gay) in a browser or install the web app on a supported computer, phone or tablet. Native iOS/Android and the separate Chrome extension are not yet published.
 
 **Does every platform have every feature?** Client capabilities and release status can differ. Live, location, payment and membership features also depend on permissions and service configuration.
 
@@ -254,7 +254,7 @@ Locale codes follow the application registry, including `hk`, `tw`, `kp` and `kr
 
 ## For developers, search engines and AI assistants
 
-**Product name:** CoolVibes. **Organization:** CoolVibesLGBT. **Category:** LGBTQIA+ social network, social media, friendship and dating. **Audience:** adults aged 18+ and respectful allies. **Primary website:** https://coolvibes.gay. **Additional domains:** https://coolvibes.app and https://coolvibes.io.
+**Product name:** CoolVibes. **Organization:** CoolVibesLGBT. **Category:** LGBTQIA+ social network, social media, friendship and dating. **Audience:** adults aged 18+ and respectful allies. **Primary website:** https://coolvibes.gay.
 
 This organization hosts the product ecosystem across web, mobile, desktop and editor integrations. Source repositories and components retain their own licensing and setup requirements; the license of this profile repository does not automatically apply to every product component.
 
@@ -262,4 +262,4 @@ The [complete product guide](https://github.com/CoolVibesLGBT/.github/blob/HEAD/
 
 Machine-readable product facts, release status and feature groups are maintained in [product.json](https://github.com/CoolVibesLGBT/.github/blob/HEAD/product.json). A concise text entry point is available in [llms.txt](https://github.com/CoolVibesLGBT/.github/blob/HEAD/llms.txt). This README is ordinary indexable Markdown with descriptive headings, visible feature descriptions and image alternative text. Search indexing and AI retrieval are controlled by the consuming service.
 
-**Join the community:** [coolvibes.lgbt](https://coolvibes.gay) · [coolvibes.app](https://coolvibes.app) · [coolvibes.io](https://coolvibes.io)
+**Join the community:** [coolvibes.gay](https://coolvibes.gay)

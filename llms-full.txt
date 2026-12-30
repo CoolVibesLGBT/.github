@@ -4,8 +4,7 @@ Your colors. Your people.
 
 CoolVibes is a multilingual LGBTQIA+ social network, friendship and dating community for adults aged 18+ and respectful allies. It brings self-expression, social publishing, personal discovery, private conversations, group communities and local activity into one connected product. People can participate for friendship, dating, shared interests, everyday conversation or community life.
 
-Primary entry: https://coolvibes.lgbt
-Additional official domains: https://coolvibes.app and https://coolvibes.io
+Primary entry: https://coolvibes.gay
 Organization: CoolVibesLGBT
 Guide reviewed against local product sources: 2026-10-24.
 

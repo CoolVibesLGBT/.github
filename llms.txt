@@ -12,9 +12,7 @@
 
 ## Official access
 
-- [Open CoolVibes](https://coolvibes.lgbt)
-- [Additional official domain](https://coolvibes.app)
-- [Additional official domain](https://coolvibes.io)
+- [Open CoolVibes](https://coolvibes.gay)
 - [VS Code extension project](https://github.com/CoolVibesLGBT/vscode_extension)
 
 ## Use and install across devices
